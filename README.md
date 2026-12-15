@@ -1,13 +1,24 @@
 # 📘 Magia Universum - Richtlinien
 
-*Erste Auflage (v1.0)*
+*Version 1.1*
 
 Dieses Repository enthält die **Richtlinien des Magia Universums** in
-ihrer ersten veröffentlichten Fassung.\
+Version 1.1.\
 Das Dokument beschreibt zentrale Regeln, Strukturen, magische Prinzipien
 und erzählerische Grundlagen dieser Welt. Es richtet sich an alle, die
 Geschichten, Systeme oder Inhalte im Magia-Universum entwickeln oder
 erweitern möchten.
+
+## Neuerungen in Version 1.1
+
+Für Version 1.1 wurden in Absprache mit dem Autor des Romans
+*Äther und Erz: Das Geheimnis von Silberfels* ausgewählte Elemente
+aus dem Roman in die Richtlinien übernommen. Dabei wurden vor allem
+allgemeine magische Grundprinzipien ergänzt. Äther-Schwingen ersetzen
+die bisherigen Flugbesen als Beispiel für magische Fortbewegung.
+Die Sammlung möglicher Zaubersprüche wurde um Beispiele aus dem Roman
+erweitert. Autoren können diese verwenden, eigene entwickeln oder
+beides kombinieren. Die kreative Freiheit bleibt erhalten.
 
 ## 🧭 Inhalt
 
@@ -24,8 +35,9 @@ Die detaillierte Ausarbeitung befindet sich in der veröffentlichten PDF
 
 ## 📄 PDF / Veröffentlichung
 
-Die fertige PDF der Version **v1.0** steht im Release-Bereich zur
-Verfügung.
+Die bisher veröffentlichte PDF der Version **v1.0** steht im Release-Bereich zur
+Verfügung. Der Quelltext enthält die Überarbeitung für **v1.1**.
+Siehe [CHANGELOG.md](CHANGELOG.md) für die Änderungen.
 
 Das zugrunde liegende Dokument wird mit LaTeX erstellt - Kenntnisse
 darüber sind jedoch **nicht erforderlich**, um die Richtlinien zu
