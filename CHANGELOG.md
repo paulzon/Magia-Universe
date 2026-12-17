@@ -1,6 +1,12 @@
 # Changelog
 
-## v1.1 – zur Veröffentlichung vorbereitet
+## v1.2 – zur Veröffentlichung vorbereitet
+
+- Nomag durch Nurex im gesamten Regelwerk ersetzt; die bisherige Definition und die Rolle der Finder bleiben erhalten.
+- Auswahl von Fokusstäben durch Resonanzabstimmung zwischen Person, Fokusstein und Materialien präzisiert. Kein festes Auswahlverfahren vorgeschrieben.
+- Versionsangaben und README aktualisiert; Lizenz und Urhebernennung unverändert.
+
+## v1.1
 
 ### Ergänzt und präzisiert
 

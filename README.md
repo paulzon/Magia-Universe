@@ -1,13 +1,18 @@
 # 📘 Magia Universum - Richtlinien
 
-*Version 1.1*
+*Version 1.2*
 
 Dieses Repository enthält die **Richtlinien des Magia Universums** in
-Version 1.1.\
+Version 1.2.\
 Das Dokument beschreibt zentrale Regeln, Strukturen, magische Prinzipien
 und erzählerische Grundlagen dieser Welt. Es richtet sich an alle, die
 Geschichten, Systeme oder Inhalte im Magia-Universum entwickeln oder
 erweitern möchten.
+
+## Neuerungen in Version 1.2
+
+- Nurex ersetzt die bisherige Bezeichnung Nomag für Menschen ohne eigenes magisches Talent.
+- Die Auswahl von Fokusstäben wird durch das Prinzip der Resonanzabstimmung präzisiert.
 
 ## Neuerungen in Version 1.1
 
@@ -35,8 +40,8 @@ Die detaillierte Ausarbeitung befindet sich in der veröffentlichten PDF
 
 ## 📄 PDF / Veröffentlichung
 
-Die bisher veröffentlichte PDF der Version **v1.0** steht im Release-Bereich zur
-Verfügung. Der Quelltext enthält die Überarbeitung für **v1.1**.
+Veröffentlichte PDF-Fassungen stehen im Release-Bereich zur Verfügung.
+Der Quelltext enthält die Überarbeitung für **v1.2**.
 Siehe [CHANGELOG.md](CHANGELOG.md) für die Änderungen.
 
 Das zugrunde liegende Dokument wird mit LaTeX erstellt - Kenntnisse
